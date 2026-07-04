@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Stack+Sans+Notch:wght@200;300;400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,650;0,700;0,800;0,900;1,400;1,700&display=swap');
+@import "tailwindcss";
+
+:root {
+  --background: #F9F9F8;
+  --foreground: #000000;
+  --primary-yellow: #FEDC00;
+  --gray-medium: #7F7F7D;
+  --gray-light: #E7E7E5;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-accent-yellow: var(--primary-yellow);
+  --font-sans: "Stack Sans Notch", "Plus Jakarta Sans", sans-serif;
+}
+
+body {
+  background: var(--background);
+  background-image: 
+    linear-gradient(to right, rgba(0, 0, 0, 0.025) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.025) 1px, transparent 1px);
+  background-size: 24px 24px;
+  color: var(--foreground);
+  font-family: "Stack Sans Notch", "Plus Jakarta Sans", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.stack-sans-notch {
+  font-family: "Stack Sans Notch", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+/* Custom Highlight Class matching the yellow highlight of Ditto */
+.yellow-highlight {
+  background-color: var(--primary-yellow);
+}
+
+/* Retro styling */
+.ditto-border {
+  border: 1.5px solid var(--foreground);
+}
+
+.ditto-shadow {
+  box-shadow: 3px 3px 0px 0px rgba(0, 0, 0, 1);
+}
+
+.ditto-shadow-hover {
+  transition: all 0.15s ease-in-out;
+}
+
+.ditto-shadow-hover:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0px 0px rgba(0, 0, 0, 1);
+}
